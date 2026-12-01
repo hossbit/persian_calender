@@ -37808,5 +37808,15 @@
     "hash": "148197af40539d790242b4daafe8931315b36bd317d8c1b9ead8f801ed22b420",
     "sequence": 0,
     "stamp": "20261129T121512Z"
+  },
+  "occasions-20361201": {
+    "hash": "ccd58233097476e82c2c5190cfadd8e15522ef065ab4b9eb1580418691f2ec47",
+    "sequence": 0,
+    "stamp": "20261201T213947Z"
+  },
+  "non-holidays-20361201": {
+    "hash": "ccd58233097476e82c2c5190cfadd8e15522ef065ab4b9eb1580418691f2ec47",
+    "sequence": 0,
+    "stamp": "20261201T213947Z"
   }
 }
