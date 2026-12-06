@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T12:19:03.274Z",
-  "events": 3580,
+  "updated": "2026-12-06T12:16:44.658Z",
+  "events": 3579,
   "holidays": 536,
   "sources": [
     {
@@ -66,7 +66,7 @@
     {
       "year": 1405,
       "mode": "fresh",
-      "lastSuccess": "2026-12-05T12:18:25.328Z"
+      "lastSuccess": "2026-12-06T12:16:10.815Z"
     },
     {
       "year": 1406,
@@ -131,8 +131,8 @@
   ],
   "unavailable": [],
   "coverage": {
-    "start": "20161205",
-    "end": "20361205",
+    "start": "20161206",
+    "end": "20361206",
     "availableYears": [
       1395,
       1396,
