@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:55:58.144Z",
+  "updated": "2026-12-08T14:43:25.449Z",
   "events": 3579,
   "holidays": 536,
   "sources": [
@@ -132,8 +132,8 @@
   ],
   "unavailable": [],
   "coverage": {
-    "start": "20161207",
-    "end": "20361207",
+    "start": "20161208",
+    "end": "20361208",
     "availableYears": [
       1395,
       1396,
