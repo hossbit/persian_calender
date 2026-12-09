@@ -1,133 +1,112 @@
 {
-  "updated": "2026-12-09T17:05:40.516Z",
-  "events": 3578,
+  "updated": "2026-12-09T18:08:22.421Z",
+  "events": 3575,
   "holidays": 535,
   "sources": [
     {
       "year": 1395,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:37.895Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:04.949Z"
     },
     {
       "year": 1396,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:41.430Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:08.125Z"
     },
     {
       "year": 1397,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:44.840Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:11.127Z"
     },
     {
       "year": 1398,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:48.313Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:14.671Z"
     },
     {
       "year": 1399,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:51.869Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:17.761Z"
     },
     {
       "year": 1400,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:55.230Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:20.932Z"
     },
     {
       "year": 1401,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:36:58.670Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:24.319Z"
     },
     {
       "year": 1402,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:02.236Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:27.482Z"
     },
     {
       "year": 1403,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:05.793Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:31.021Z"
     },
     {
       "year": 1404,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:09.105Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:37.069Z"
     },
     {
       "year": 1405,
-      "mode": "cached",
-      "lastSuccess": "2026-12-06T12:16:10.815Z",
-      "error": "Page: No events found; page structure may have changed; selector: Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:37.121Z"
     },
     {
       "year": 1406,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:12.597Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:42.962Z"
     },
     {
       "year": 1407,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:16.027Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:47.920Z"
     },
     {
       "year": 1408,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:19.536Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:52.918Z"
     },
     {
       "year": 1409,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:23.072Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:07:57.327Z"
     },
     {
       "year": 1410,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:26.408Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:01.503Z"
     },
     {
       "year": 1411,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:29.854Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:05.595Z"
     },
     {
       "year": 1412,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:33.338Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:09.474Z"
     },
     {
       "year": 1413,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:36.841Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:13.798Z"
     },
     {
       "year": 1414,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:40.273Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:18.082Z"
     },
     {
       "year": 1415,
-      "mode": "cached",
-      "lastSuccess": "2026-12-04T04:37:43.788Z",
-      "error": "Missing or unsuccessful yearly-calendar response"
+      "mode": "fresh",
+      "lastSuccess": "2026-12-09T18:08:22.167Z"
     }
   ],
   "unavailable": [],
