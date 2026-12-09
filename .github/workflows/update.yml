@@ -51,3 +51,5 @@ jobs:
             git pull --rebase -X theirs origin main
             git push
           fi
+      - name: هشدار در صورت کهنه شدن داده‌های منبع
+        run: node scripts/check-freshness.mjs

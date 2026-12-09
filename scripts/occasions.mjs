@@ -6,11 +6,14 @@ import {loadYear,persianKey as key} from './source-data.mjs';
 import {createSourceClient} from './collector.mjs';
 const fetchSourceYear=createSourceClient();
 const today=new Date(); const year=Number(key(today).slice(0,4));
+const {start,end}=calendarWindow(today);
+// The Gregorian window can begin or end in a neighbouring Persian year of the nominal +/-10 span.
+const firstYear=Math.min(year-10,Number(key(start).slice(0,4))); const lastYear=Math.max(year+10,Number(key(new Date(+end-86400000)).slice(0,4)));
 mkdirSync('data/occasions',{recursive:true});
 const revisions=existsSync('data/occasions/revisions.json')?JSON.parse(readFileSync('data/occasions/revisions.json','utf8')):{};
 const sources=[]; const unavailable=[]; const all=new Map();
 const previousSources=existsSync('feeds/occasions-status.json')?JSON.parse(readFileSync('feeds/occasions-status.json','utf8')).sources:[];
-for(let y=year-10;y<=year+10;y++) {
+for(let y=firstYear;y<=lastYear;y++) {
  const path=`data/occasions/${y}.json`; let rows; let mode='fresh'; let errorMessage;
  let lastSuccess=previousSources.find(source=>source.year===y)?.lastSuccess??null;
  try {
@@ -32,7 +35,6 @@ const clean=s=>fa(s.replace(/\s*\[[^\]]*\]/g,'').replace(/\s+/g,' ').trim());
 const header=name=>['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//hossbit//Persian Occasions//FA','CALSCALE:GREGORIAN','METHOD:PUBLISH',`X-WR-CALNAME:${name}`,'REFRESH-INTERVAL;VALUE=DURATION:P1D','X-PUBLISHED-TTL:P1D'];
 const nonholidays=header('مناسبت‌های غیرتعطیل');
 const combined=header('تعطیلات و مناسبت‌های ایران'); const holidays=header('تعطیلات ایران'); let count=0;let holidayCount=0;
-const {start,end}=calendarWindow(today);
 for(let d=start;d<end;d=new Date(+d+86400000)) {
  const date=key(d); const rows=all.get(date); if(!rows?.length)continue;
  for(const [kind,list,target] of [['occasions',rows,combined],['holidays',rows.filter(e=>e.is_holiday),holidays],['non-holidays',rows.filter(e=>!e.is_holiday),nonholidays]]) {

@@ -10,60 +10,64 @@ DIGITS = str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩', '012345678901
 def normalize(text):
     return re.sub(r'[\u064b-\u065f\u0670]', '', text).replace('ي', 'ی').replace('ك', 'ک').translate(DIGITS).strip()
 
+FIELD = re.compile(r'__(date|event)(?:__|$)')
+
+
 class YearPage(HTMLParser):
+    """Collect event rows by structure rather than by build-specific class names.
+
+    Each event is a ``div`` whose direct children include a ``*__date`` and a
+    ``*__event`` span (a ``__holiday`` modifier marks holidays). The CSS-module
+    prefix changes with every site build, so only the stable suffixes are used.
+    """
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.years = set()
         self.months = set()
         self.items = []
-        self.item = None
-        self.div_depth = 0
-        self.capture = None
+        self.frames = []      # one entry per open <div>: its item, or None
+        self.capture = None   # (item, field) while inside a date/event span
         self.span_depth = 0
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        ident = attrs.get('id', '')
+        ident = attrs.get('id') or ''
         if tag == 'input' and ident == 'year':
-            self.years.add(normalize(attrs.get('value', '')))
+            self.years.add(normalize(attrs.get('value') or ''))
         if re.fullmatch(r'Month_\d+', ident):
             self.months.add(int(ident.split('_')[1]))
-        classes = attrs.get('class', '')
+        classes = attrs.get('class') or ''
         if tag == 'div':
-            if self.item is not None:
-                self.div_depth += 1
-            elif any(c.startswith('EventListItem') for c in classes.split()):
-                self.item = {'date': '', 'description': '', 'holiday': False}
-                self.div_depth = 1
-        if self.item is not None and tag == 'span':
+            self.frames.append(None)
+        elif tag == 'span':
             if self.capture:
                 self.span_depth += 1
-            elif 'EventListItem' in classes:
-                if '__date' in classes:
-                    self.capture = 'date'
-                elif '__event' in classes:
-                    self.capture = 'description'
-                if self.capture:
-                    self.span_depth = 1
-                    self.item['holiday'] |= 'holiday' in classes.lower()
+                return
+            field = next((m[1] for m in map(FIELD.search, classes.split()) if m), None)
+            if field and self.frames:
+                item = self.frames[-1]
+                if item is None:
+                    item = self.frames[-1] = {'date': '', 'description': '', 'holiday': False}
+                self.capture = (item, 'date' if field == 'date' else 'description')
+                self.span_depth = 1
+                item['holiday'] |= 'holiday' in classes.lower()
 
     def handle_endtag(self, tag):
-        if self.item is None:
-            return
         if tag == 'span' and self.capture:
             self.span_depth -= 1
             if self.span_depth == 0:
                 self.capture = None
-        if tag == 'div':
-            self.div_depth -= 1
-            if self.div_depth == 0:
-                self.items.append(self.item)
-                self.item = None
+        elif tag == 'div' and self.frames:
+            item = self.frames.pop()
+            if item is not None:
                 self.capture = None
+                self.items.append(item)
 
     def handle_data(self, text):
-        if self.item is not None and self.capture:
-            self.item[self.capture] += text
+        if self.capture:
+            item, field = self.capture
+            item[field] += text
 
 
 def parse_year(html, year):
@@ -105,6 +109,11 @@ def parse_action(payload, year):
             obj, _ = decoder.raw_decode(payload[match.end() - 1:])
         except json.JSONDecodeError:
             continue
+        # Newer responses wrap the result as {"ok": true, "value": {...}}.
+        if isinstance(obj, dict) and isinstance(obj.get('value'), dict) and 'ok' in obj:
+            if obj['ok'] is not True:
+                continue
+            obj = obj['value']
         if isinstance(obj, dict) and isinstance(obj.get('data'), list):
             result = obj
             break

@@ -1,0 +1,11 @@
+{
+  "name": "persian-calendar",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/generate.mjs && node scripts/occasions.mjs && node scripts/variants.mjs",
+    "test": "node scripts/test-source.mjs && node scripts/test-collector.mjs && node scripts/test.mjs && node scripts/test-occasions.mjs && node scripts/test-variants.mjs && node scripts/test-simulation.mjs",
+    "check:freshness": "node scripts/check-freshness.mjs"
+  }
+}

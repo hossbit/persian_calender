@@ -15,6 +15,13 @@ const parsed=parseYearResponse(html,1405);
 assert.equal(parsed.length,rows.length);
 assert.equal(parsed[0].events[0].description,rows[0].events[0].description);
 assert.equal(parsed[0].events[0].is_holiday,rows[0].events[0].is_holiday);
+// Current site build: hashed CSS-module prefixes, bracketed secondary-calendar spans and comment nodes.
+const modernItems=rows.flatMap(r=>r.events.map(e=>{
+ const [,month,day]=r.date.split('-').map(Number);const flag=e.is_holiday?' Yr-jba_root__date__holiday':'';const eflag=e.is_holiday?' Yr-jba_root__event__holiday':'';
+ return `<div class="Yr-jba_root"><span class="Yr-jba_root__date${flag}">${day}<!-- --> <!-- -->${names[month-1]}</span><span class="Yr-jba_root__event${eflag}">${esc(e.description)}</span><span class="Yr-jba_root__otherBase \n Yr-jba_root__en">[ March 21 ]</span></div>`;
+})).join('');
+const modernHtml=`<input aria-invalid="false" id="year" type="text" value="1405"/>${months}<div class="P4PIKq_root"><h2>مناسبت‌های ماه فروردین</h2><div class="P4PIKq_root__events"><div class="P4PIKq_root__events__container">${modernItems}</div></div></div>`;
+assert.deepEqual(parseYearResponse(modernHtml,1405),parsed);
 assert.throws(()=>parseYearResponse(html,1404),/Wrong year/);
 assert.throws(()=>parseYearResponse(html.replace('<div id="Month_11"></div>',''),1405),/twelve months/);
 assert.throws(()=>parseYearResponse(`<input id="year" value="1405">${months}`,1405),/No events/);
@@ -24,6 +31,11 @@ function actionPayload(year) {
  return '0:{"a":"$@1"}\n2:T4,test1:'+JSON.stringify({status_code:200,error:null,data:months});
 }
 assert.equal(parseYearResponse(actionPayload(1404),1404,true).length,data(1404).length);
+// Newer responses wrap the same result as {"ok":true,"value":{...}}.
+const wrap=(year,ok=true)=>{const inner=JSON.parse(actionPayload(year).slice(actionPayload(year).indexOf('1:')+2));return '0:{"a":"$@1"}\n1:'+JSON.stringify({ok,value:inner});};
+assert.deepEqual(parseYearResponse(wrap(1404),1404,true),parseYearResponse(actionPayload(1404),1404,true));
+assert.throws(()=>parseYearResponse(wrap(1404,false),1404,true),/Missing/);
+assert.throws(()=>parseYearResponse(wrap(1404),1405,true),/Wrong year/);
 assert.throws(()=>parseYearResponse(actionPayload(1404),1405,true),/Wrong year/);
 assert.throws(()=>parseYearResponse('0:{"error":"broken"}',1404,true),/Missing/);
 const hash='a'.repeat(40);
