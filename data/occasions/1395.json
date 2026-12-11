@@ -1495,6 +1495,10 @@
       {
         "description": "روز جهانی کوهستان",
         "is_holiday": false
+      },
+      {
+        "description": "سالروز نجات آذربایجان",
+        "is_holiday": false
       }
     ],
     "is_holiday": false

@@ -1507,6 +1507,10 @@
       {
         "description": "ولادت امام علی (ع) و روز پدر",
         "is_holiday": true
+      },
+      {
+        "description": "سالروز نجات آذربایجان",
+        "is_holiday": false
       }
     ],
     "is_holiday": true
