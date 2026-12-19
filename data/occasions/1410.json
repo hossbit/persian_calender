@@ -1577,6 +1577,10 @@
       {
         "description": "سالروز عملیات کربلای 4 [1365 خورشیدی]",
         "is_holiday": false
+      },
+      {
+        "description": "روز ملی ثبت احوال",
+        "is_holiday": false
       }
     ],
     "is_holiday": false
