@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="تقویم شمسی، تعطیلات و مناسبت‌های ایران: ساخت لینک اشتراک برای گوشی و کامپیوتر، نمای ماه، جست‌وجو و تبدیل تاریخ.">
+<title>تقویم شمسی</title>
+<link rel="icon" href="web/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="web/style.css">
+<script type="module" src="web/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1>تقویم شمسی</h1><p id="today-line"></p></div>
+  <nav role="tablist" aria-label="بخش‌ها">
+    <button role="tab" id="tab-subscribe" aria-controls="subscribe" aria-selected="true">اشتراک</button>
+    <button role="tab" id="tab-calendar" aria-controls="calendar" aria-selected="false" tabindex="-1">تقویم</button>
+    <button role="tab" id="tab-convert" aria-controls="convert" aria-selected="false" tabindex="-1">تبدیل</button>
+  </nav>
+</header>
+<main>
+<noscript><p class="notice">این صفحه به JavaScript نیاز دارد. لینک‌ها در راهنمای مخزن هم هستند.</p></noscript>
+
+<section role="tabpanel" id="subscribe" aria-labelledby="tab-subscribe">
+  <div class="split">
+    <form id="wizard" class="stack">
+      <h2>در تقویم گوشی یا کامپیوترت چه ببینی؟</h2>
+      <fieldset><legend>تاریخ شمسی</legend><div class="options samples" id="date-options"></div></fieldset>
+      <fieldset><legend>مناسبت‌ها</legend><div class="options">
+        <label><input type="radio" name="events" value="holidays" checked><span>فقط تعطیلات</span></label>
+        <label><input type="radio" name="events" value="all"><span>تعطیلات و مناسبت‌ها</span></label>
+        <label><input type="radio" name="events" value="non-holidays"><span>فقط غیرتعطیل</span></label>
+        <label><input type="radio" name="events" value="none"><span>هیچ‌کدام</span></label>
+      </div></fieldset>
+      <fieldset><legend>گزینه‌ها</legend><div class="checks">
+        <label><input type="checkbox" name="fridays"><span><b>جمعه‌ها</b><small>هر جمعه یک رویداد داشته باشد</small></span></label>
+        <label id="forecast-row"><input type="checkbox" name="forecasts" checked><span><b>پیش‌بینی سال‌های آینده</b><small>ممکن است بعداً تغییر کند؛ با کلمهٔ «پیش‌بینی» مشخص است</small></span></label>
+        <label><input type="checkbox" name="reminder"><span><b>یادآوری تعطیلات</b><small>روز قبل، ساعت ۹ صبح: «فردا تعطیل»</small></span></label>
+        <label id="separate-row"><input type="checkbox" name="separate"><span><b>رنگ جدا</b><small>تاریخ و مناسبت‌ها در لینک‌های جدا، تا هرکدام رنگ خودش را داشته باشد</small></span></label>
+      </div></fieldset>
+    </form>
+    <div class="stack">
+      <h2 id="links-title" aria-live="polite"></h2>
+      <div id="links" class="stack"></div>
+      <div class="card" id="steps-card">
+        <h3>افزودن به دستگاه</h3>
+        <label class="field"><span>برنامه</span><select id="device"></select></label>
+        <ol id="steps"></ol>
+        <p class="hint" id="device-note"></p>
+        <p class="hint"><a id="device-help" rel="noopener">راهنمای سازنده</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section role="tabpanel" id="calendar" aria-labelledby="tab-calendar" hidden>
+  <div class="split calendar-split">
+    <div>
+      <div class="month-bar">
+        <button id="previous" class="icon" aria-label="ماه قبل">‹</button>
+        <select id="month" aria-label="ماه"></select>
+        <select id="year" aria-label="سال"></select>
+        <button id="next" class="icon" aria-label="ماه بعد">›</button>
+        <button id="go-today">امروز</button>
+      </div>
+      <p id="gregorian-span" class="hint"></p>
+      <table class="month"><thead><tr id="weekdays"></tr></thead><tbody id="days"></tbody></table>
+      <p id="month-notice" class="notice" role="status" hidden></p>
+      <div id="day" class="card" aria-live="polite"></div>
+    </div>
+    <div class="stack">
+      <label class="field search"><span>جست‌وجو در مناسبت‌ها</span><input id="search" type="search" placeholder="مثلاً نوروز یا روز پدر" autocomplete="off"></label>
+      <h3 id="list-title" aria-live="polite"></h3>
+      <ul id="list" class="events"></ul>
+    </div>
+  </div>
+</section>
+
+<section role="tabpanel" id="convert" aria-labelledby="tab-convert" hidden>
+  <div class="converters">
+    <form class="card stack" id="from-persian">
+      <h2>شمسی به میلادی</h2>
+      <div class="date-fields">
+        <label class="field"><span>روز</span><input id="pd" inputmode="numeric" maxlength="2" autocomplete="off"></label>
+        <label class="field"><span>ماه</span><select id="pm"></select></label>
+        <label class="field"><span>سال</span><input id="py" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+      </div>
+      <output id="persian-result"></output>
+    </form>
+    <form class="card stack" id="from-gregorian">
+      <h2>میلادی به شمسی</h2>
+      <div class="date-fields">
+        <label class="field"><span>روز</span><input id="gd" inputmode="numeric" maxlength="2" autocomplete="off"></label>
+        <label class="field"><span>ماه</span><select id="gm"></select></label>
+        <label class="field"><span>سال</span><input id="gy" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+      </div>
+      <output id="gregorian-result"></output>
+    </form>
+  </div>
+  <p><button id="convert-today">امروز در هر دو</button></p>
+</section>
+</main>
+<footer><p>تعطیلی‌های اضطراری و استانی در این تقویم نیستند. <a href="https://github.com/hossbit/persian_calender">راهنما و کد</a></p></footer>
+</body>
+</html>

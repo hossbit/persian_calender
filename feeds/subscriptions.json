@@ -26,6 +26,11 @@
       "url": "https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/fridays.ics"
     },
     {
+      "id": "holiday-reminders",
+      "name": "یادآوری تعطیلات از یک روز قبل",
+      "url": "https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/holiday-reminders.ics"
+    },
+    {
       "id": "holidays-current",
       "name": "تعطیلات؛ بدون پیش‌بینی سال‌های آینده",
       "url": "https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/holidays-current.ics"

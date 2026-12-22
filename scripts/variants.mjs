@@ -28,6 +28,17 @@ const holidayEvents=parse('holidays'); const holidayDays=new Set(holidayEvents.m
 write('holidays-with-fridays','تعطیلات و جمعه‌ها',[...holidayEvents,...fridays.filter(e=>!holidayDays.has(+dateOf(e)))]);
 write('dates-holidays','تاریخ شمسی و فقط تعطیلات',[...dates,...holidayEvents]);
 write('combined-current','تاریخ شمسی و مناسبت‌ها بدون پیش‌بینی سال‌های آینده',[...dates,...parse('occasions-current')]);
+// One entry on the day before each coming holiday, with an alarm at 9:00. Only the next 400 days:
+// older alarms could go off as "missed" in some programs, and far forecasts may still change.
+const from=Date.parse(JSON.parse(readFileSync('feeds/status.json','utf8')).updated); const oneDay=86400000;
+const stamp=time=>new Date(time).toISOString().slice(0,10).replaceAll('-','');
+write('holiday-reminders','یادآوری تعطیلات از یک روز قبل',holidayEvents.filter(e=>+dateOf(e)>=from&&+dateOf(e)<=from+400*oneDay).map(e=>{
+ const day=+dateOf(e); const summary=e.find(x=>x.startsWith('SUMMARY;')).replace('تعطیل: ','فردا تعطیل: ');
+ return e.flatMap(line=>line.startsWith('UID:')?[line.replace('UID:holidays-','UID:reminder-')]
+  :line.startsWith('DTSTART;')?['DTSTART;VALUE=DATE:'+stamp(day-oneDay)]:line.startsWith('DTEND;')?['DTEND;VALUE=DATE:'+stamp(day)]
+  :line.startsWith('SUMMARY;')?[summary]
+  :line==='END:VEVENT'?['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+summary.slice(summary.indexOf(':')+1),'TRIGGER:PT9H','END:VALARM',line]:[line]);
+}));
 console.log('Calendar variants generated.');
 
 // A client-neutral catalogue: the same HTTPS URLs are used on every platform.

@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - 'scripts/**'
+      - 'web/**'
+      - 'index.html'
       - '.github/workflows/update.yml'
 permissions:
   contents: write
@@ -41,6 +43,7 @@ jobs:
           node scripts/test-occasions.mjs
           node scripts/test-variants.mjs
           node scripts/test-simulation.mjs
+          node scripts/test-web.mjs
       - name: انتشار در همان لینک ثابت
         run: |
           git config user.name 'github-actions[bot]'

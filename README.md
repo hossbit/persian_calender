@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://github.com/hossbit/persian_calender/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/hossbit/persian_calender/update.yml?branch=main&amp;style=for-the-badge&amp;label=Daily%20Update&amp;labelColor=0F172A&amp;logo=githubactions&amp;logoColor=white" alt="وضعیت به‌روزرسانی روزانه"></a>
   <a href="#subscriptions"><img src="https://img.shields.io/badge/FORMAT-ICS-0D9488?style=for-the-badge&amp;labelColor=0F172A" alt="فرمت استاندارد ICS"></a>
-  <a href="#subscriptions"><img src="https://img.shields.io/badge/FEEDS-16-0284C7?style=for-the-badge&amp;labelColor=0F172A" alt="شانزده حالت اشتراک"></a>
+  <a href="#subscriptions"><img src="https://img.shields.io/badge/FEEDS-17-0284C7?style=for-the-badge&amp;labelColor=0F172A" alt="هفده حالت اشتراک"></a>
   <a href="TECHNICAL.md"><img src="https://img.shields.io/badge/DATES-%C2%B110%20YEARS-7C3AED?style=for-the-badge&amp;labelColor=0F172A" alt="ده سال گذشته و ده سال آینده"></a>
 </p>
 
@@ -29,6 +29,14 @@ Persian / Jalali / Shamsi ICS subscriptions for Apple Calendar, Thunderbird, Evo
 [راهنمای همهٔ سیستم‌عامل‌ها](PLATFORMS.md) · [English guide](README.en.md) · [انتخاب لینک اشتراک](#subscriptions)
 
 تاریخ روزانه و جمعه‌ها: **۱۰ سال گذشته تا ۱۰ سال آینده**؛ بازه هر روز جلو می‌رود. مناسبت‌ها و تعطیلات خودکار دریافت می‌شوند و پوشش آن‌ها به دادهٔ موجود وابسته است.
+
+## صفحهٔ وب
+
+**[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/)** (پس از فعال شدن GitHub Pages)
+
+- **اشتراک:** چند سؤال کوتاه، سپس لینک مناسب با دکمهٔ کپی، کد QR و مراحل دستگاه خودت.
+- **تقویم:** نمای ماه با تعطیلات، مناسبت‌ها و جست‌وجو.
+- **تبدیل:** شمسی به میلادی و برعکس.
 
 ## استفاده در سیستم‌عامل‌های مختلف
 
@@ -228,6 +236,12 @@ Persian / Jalali / Shamsi ICS subscriptions for Apple Calendar, Thunderbird, Evo
 </table>
 
 </div>
+
+### یادآوری تعطیلات (اختیاری)
+
+یک رویداد در روز قبل از هر تعطیلی، با عنوان «فردا تعطیل: …» و هشدار ساعت ۹ صبح؛ برای ۴۰۰ روز آینده: [**لینک اشتراک**](https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/holiday-reminders.ics)
+
+در آیفون و مک، گزینهٔ Remove Alerts همان اشتراک باید خاموش باشد. Google Calendar و Outlook ممکن است هشدار داخل فید را نادیده بگیرند؛ خود رویداد همچنان دیده می‌شود.
 
 فقط حالت‌های لازم را اضافه کن؛ لینک‌های هم‌پوشان ممکن است رویداد تکراری نشان بدهند. نسخهٔ ترکیبی را همراه تاریخ کوتاه یا همهٔ مناسبت‌ها اضافه نکن.
 

@@ -4,6 +4,10 @@
 
 Add Persian (Jalali / Shamsi / Solar Hijri) dates, Iranian holidays and Persian calendar events to Apple Calendar, Thunderbird, Evolution, Google Calendar and Outlook using public ICS calendar subscriptions on Linux, macOS, Windows, Android and iOS. No account or app installation is required for the feeds.
 
+## Web page
+
+[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/) (once GitHub Pages is on; in Persian) picks the right link for you with a QR code and steps for your device, shows a searchable month view, and converts dates both ways.
+
 ## Other platforms
 
 The same HTTPS feed URLs work with calendar applications that support remote ICS subscriptions:
@@ -34,9 +38,10 @@ Subscribe to the URL instead of downloading and importing the file, so future ch
 | Iranian occasion-based holidays | https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/holidays.ics |
 | All Persian occasions and holidays | https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/occasions.ics |
 | Persian dates and holidays in one feed | https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/dates-holidays.ics |
+| Reminder on the day before each holiday, alarm at 9:00 | https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/holiday-reminders.ics |
 | Persian dates and all occasions in one feed | https://raw.githubusercontent.com/hossbit/persian_calender/main/feeds/combined.ics |
 
-There are **16 subscription options**, including full dates, numeric dates, weekday labels, Fridays, non-holiday occasions and versions excluding occasions in future Persian years. See the [visual guide](README.md#subscriptions).
+There are **17 subscription options**, including full dates, numeric dates, weekday labels, Fridays, non-holiday occasions and versions excluding occasions in future Persian years. See the [visual guide](README.md#subscriptions).
 
 ## How automatic updates work
 
@@ -46,7 +51,7 @@ Holiday and occasion coverage depends on the source data available for each year
 
 ## What appears in Calendar?
 
-Feed names and date labels are in Persian. Events contain only a title and date; no description or location is supplied. Entries are transparent all-day events with no embedded alarms. The feeds display Persian dates as events; they do not change the native month layout or the language of iOS. Pick a separate color for each subscription in Calendar. Avoid subscribing to overlapping feeds if you do not want duplicate entries.
+Feed names and date labels are in Persian. Events contain only a title and date; no description or location is supplied. Entries are transparent all-day events with no embedded alarms, except the optional holiday-reminders feed. The feeds display Persian dates as events; they do not change the native month layout or the language of iOS. Pick a separate color for each subscription in Calendar. Avoid subscribing to overlapping feeds if you do not want duplicate entries.
 
 ## Source and technical details
 
