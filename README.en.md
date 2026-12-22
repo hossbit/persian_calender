@@ -6,7 +6,7 @@ Add Persian (Jalali / Shamsi / Solar Hijri) dates, Iranian holidays and Persian 
 
 ## Web page
 
-[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/) (once GitHub Pages is on; in Persian) picks the right link for you with a QR code and steps for your device, shows a searchable month view, and converts dates both ways.
+[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/) (in Persian) picks the right link for you with a QR code and steps for your device, shows a searchable month view, and converts dates both ways.
 
 ## Other platforms
 

@@ -32,7 +32,7 @@ Persian / Jalali / Shamsi ICS subscriptions for Apple Calendar, Thunderbird, Evo
 
 ## صفحهٔ وب
 
-**[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/)** (پس از فعال شدن GitHub Pages)
+**[hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/)**
 
 - **اشتراک:** چند سؤال کوتاه، سپس لینک مناسب با دکمهٔ کپی، کد QR و مراحل دستگاه خودت.
 - **تقویم:** نمای ماه با تعطیلات، مناسبت‌ها و جست‌وجو.
