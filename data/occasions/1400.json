@@ -1626,16 +1626,6 @@
     "is_holiday": false
   },
   {
-    "date": "1400-10-12",
-    "events": [
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
-      }
-    ],
-    "is_holiday": false
-  },
-  {
     "date": "1400-10-13",
     "events": [
       {
@@ -1960,6 +1950,16 @@
       },
       {
         "description": "روزجهانی زنان",
+        "is_holiday": false
+      }
+    ],
+    "is_holiday": false
+  },
+  {
+    "date": "1400-12-21",
+    "events": [
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
         "is_holiday": false
       }
     ],

@@ -1619,10 +1619,6 @@
       {
         "description": "جشن آغاز سال نو میلادی",
         "is_holiday": false
-      },
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
       }
     ],
     "is_holiday": false
@@ -1854,6 +1850,16 @@
     "events": [
       {
         "description": "روزجهانی زنان",
+        "is_holiday": false
+      }
+    ],
+    "is_holiday": false
+  },
+  {
+    "date": "1395-12-21",
+    "events": [
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
         "is_holiday": false
       }
     ],

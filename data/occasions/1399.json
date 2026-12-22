@@ -1607,10 +1607,6 @@
       {
         "description": "جشن آغاز سال نو میلادی",
         "is_holiday": false
-      },
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
       }
     ],
     "is_holiday": false
@@ -1923,6 +1919,10 @@
       {
         "description": "مبعث رسول اکرم (ص)",
         "is_holiday": true
+      },
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
+        "is_holiday": false
       }
     ],
     "is_holiday": true

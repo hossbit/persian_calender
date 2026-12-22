@@ -1670,16 +1670,6 @@
     "is_holiday": false
   },
   {
-    "date": "1396-10-12",
-    "events": [
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
-      }
-    ],
-    "is_holiday": false
-  },
-  {
     "date": "1396-10-15",
     "events": [
       {
@@ -1912,6 +1902,16 @@
     "events": [
       {
         "description": "ولادت حضرت فاطمه زهرا (س) و روز مادر",
+        "is_holiday": false
+      }
+    ],
+    "is_holiday": false
+  },
+  {
+    "date": "1396-12-21",
+    "events": [
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
         "is_holiday": false
       }
     ],

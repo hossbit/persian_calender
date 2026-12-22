@@ -1672,16 +1672,6 @@
     "is_holiday": false
   },
   {
-    "date": "1397-10-12",
-    "events": [
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
-      }
-    ],
-    "is_holiday": false
-  },
-  {
     "date": "1397-10-15",
     "events": [
       {
@@ -1922,6 +1912,16 @@
     "events": [
       {
         "description": "شهادت امام علی النقی (ع)",
+        "is_holiday": false
+      }
+    ],
+    "is_holiday": false
+  },
+  {
+    "date": "1397-12-21",
+    "events": [
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
         "is_holiday": false
       }
     ],

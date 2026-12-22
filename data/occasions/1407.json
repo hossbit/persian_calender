@@ -1599,10 +1599,6 @@
       {
         "description": "جشن آغاز سال نو میلادی",
         "is_holiday": false
-      },
-      {
-        "description": "روز حافظ",
-        "is_holiday": false
       }
     ],
     "is_holiday": true
@@ -1899,6 +1895,10 @@
       {
         "description": "شهادت امام جعفر صادق (ع)",
         "is_holiday": true
+      },
+      {
+        "description": "روز بزرگداشت حکیم نظامی گنجوی",
+        "is_holiday": false
       }
     ],
     "is_holiday": true
