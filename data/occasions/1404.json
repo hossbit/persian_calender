@@ -1587,6 +1587,10 @@
       {
         "description": "روز بزرگداشت دوستی",
         "is_holiday": false
+      },
+      {
+        "description": "روز بزرگداشت رودکی پدر شعر پارسی",
+        "is_holiday": false
       }
     ],
     "is_holiday": false

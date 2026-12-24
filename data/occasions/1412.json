@@ -1565,6 +1565,10 @@
       {
         "description": "عید سعید فطر",
         "is_holiday": true
+      },
+      {
+        "description": "روز بزرگداشت رودکی پدر شعر پارسی",
+        "is_holiday": false
       }
     ],
     "is_holiday": true
