@@ -38054,16 +38054,6 @@
     "sequence": 0,
     "stamp": "20261223T103257Z"
   },
-  "occasions-20161224": {
-    "hash": "d9a8c109c946f6dd3de06b593aca37892444ea43d22f45cf969735f5a0382fa2",
-    "sequence": 0,
-    "stamp": "20261224T104438Z"
-  },
-  "non-holidays-20161224": {
-    "hash": "d9a8c109c946f6dd3de06b593aca37892444ea43d22f45cf969735f5a0382fa2",
-    "sequence": 0,
-    "stamp": "20261224T104438Z"
-  },
   "occasions-20201224": {
     "hash": "d9a8c109c946f6dd3de06b593aca37892444ea43d22f45cf969735f5a0382fa2",
     "sequence": 0,
@@ -38128,5 +38118,15 @@
     "hash": "201228abd3f7d161101c6c4061b4624f213cebe2d800595c3ffc55f93f460331",
     "sequence": 0,
     "stamp": "20261224T104438Z"
+  },
+  "occasions-20361225": {
+    "hash": "8b31f00495e38c1165b70561960486a51104744c377d42f5dee0bb1ed3a22157",
+    "sequence": 0,
+    "stamp": "20261225T105313Z"
+  },
+  "non-holidays-20361225": {
+    "hash": "8b31f00495e38c1165b70561960486a51104744c377d42f5dee0bb1ed3a22157",
+    "sequence": 0,
+    "stamp": "20261225T105313Z"
   }
 }
