@@ -1925,6 +1925,10 @@
       {
         "description": "تعطیل به مناسبت عید سعید فطر",
         "is_holiday": true
+      },
+      {
+        "description": "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]",
+        "is_holiday": true
       }
     ],
     "is_holiday": true

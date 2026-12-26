@@ -59,17 +59,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reminder-20270228@hossbit.github.io
-DTSTAMP:20261015T170603Z
-LAST-MODIFIED:20261015T170603Z
-SEQUENCE:1
+DTSTAMP:20261226T102407Z
+LAST-MODIFIED:20261226T102407Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY;LANGUAGE=fa:فردا تعطیل: شهادت حضرت علی (ع)
+SUMMARY;LANGUAGE=fa:فردا تعطیل: شهادت حضرت علی (ع)؛ 
+ شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم 
+ انقلاب اسلامی
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:فردا تعطیل: شهادت حضرت علی (ع)
+DESCRIPTION:فردا تعطیل: شهادت حضرت علی (ع)؛ شهاد
+ ت حضرت آیت‌الله خامنه‌ای رهبر معظم انقل
+ اب اسلامی
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT

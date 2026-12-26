@@ -1893,9 +1893,13 @@
       {
         "description": "شهادت امام محمد باقر (ع)",
         "is_holiday": false
+      },
+      {
+        "description": "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]",
+        "is_holiday": true
       }
     ],
-    "is_holiday": false
+    "is_holiday": true
   },
   {
     "date": "1412-12-11",

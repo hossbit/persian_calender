@@ -1880,6 +1880,16 @@
     "is_holiday": false
   },
   {
+    "date": "1407-12-09",
+    "events": [
+      {
+        "description": "شهادت حضرت آیت‌الله خامنه‌ای رهبر معظم انقلاب اسلامی [ ۱۴۰۴ خورشیدی ]",
+        "is_holiday": true
+      }
+    ],
+    "is_holiday": true
+  },
+  {
     "date": "1407-12-15",
     "events": [
       {
