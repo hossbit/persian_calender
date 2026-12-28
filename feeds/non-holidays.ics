@@ -38533,4 +38533,18 @@ SUMMARY;LANGUAGE=fa:پیش‌بینی: زمین لرزه ی بم؛ جشن
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
+BEGIN:VEVENT
+UID:non-holidays-20361228@hossbit.github.io
+DTSTAMP:20261228T115854Z
+LAST-MODIFIED:20261228T115854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20361228
+DTEND;VALUE=DATE:20361229
+SUMMARY;LANGUAGE=fa:پیش‌بینی: دی به آذر روز، دومین
+  جشن دیگان؛ روز بزرگداشت یعقوب لیث صفاری 
+ (رادمان پورماهک) نخستین پادشاه ایرانی پس 
+ از اسلام
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
 END:VCALENDAR
