@@ -2041,6 +2041,10 @@
       {
         "description": "روز بزرگداشت اختر چرخ ادب، پروین اعتصامی",
         "is_holiday": false
+      },
+      {
+        "description": "جشن چهارشنبه سوری",
+        "is_holiday": false
       }
     ],
     "is_holiday": false
