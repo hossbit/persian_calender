@@ -15189,16 +15189,6 @@
     "sequence": 2,
     "stamp": "20261015T170603Z"
   },
-  "occasions-20170101": {
-    "hash": "c979e5de31e293c13da25391bcaf617467daba00da827450f7599ccbabb06b79",
-    "sequence": 2,
-    "stamp": "20261222T063052Z"
-  },
-  "non-holidays-20170101": {
-    "hash": "c979e5de31e293c13da25391bcaf617467daba00da827450f7599ccbabb06b79",
-    "sequence": 2,
-    "stamp": "20261222T063052Z"
-  },
   "occasions-20170104": {
     "hash": "486f932a2b677ffa451faae7db0e8d416823f5aaf382f7a67313332f2fb4a698",
     "sequence": 1,
@@ -38223,5 +38213,15 @@
     "hash": "3db9292f7085d0d4e63d4ed31db3e332e2af0e19c3f71f386f4c37a6009d52e8",
     "sequence": 0,
     "stamp": "20270101T113121Z"
+  },
+  "occasions-20370102": {
+    "hash": "2e3db609c1fc2751352174336d917e6567fc6cff8e5e8ba529c33bf589f70828",
+    "sequence": 0,
+    "stamp": "20270102T103827Z"
+  },
+  "non-holidays-20370102": {
+    "hash": "2e3db609c1fc2751352174336d917e6567fc6cff8e5e8ba529c33bf589f70828",
+    "sequence": 0,
+    "stamp": "20270102T103827Z"
   }
 }
